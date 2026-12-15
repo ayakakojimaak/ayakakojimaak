@@ -1,5 +1,4 @@
 <img width="1584" height="396" alt="header-white-bg" src="https://github.com/user-attachments/assets/c2867e6b-08c6-4ddd-8f16-49ea92e414d0" />
-![header](https://github.com/user-attachments/assets/18660acc-2f71-47e3-97ca-8366e4c672df)
 
 <p align="left">
 <a href="https://www.linkedin.com/in/ayakakojimaak/" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" height="30" width="40" /></a>
