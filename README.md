@@ -7,7 +7,6 @@
 </p>
 &nbsp;
 
-<h1 align="left"> About Me</h1>
 <p align="justify">Hi there 👋</br>
 I'm Ayaka Kojima, a freelance Front-End Developer & UI Designer with 9+ years of experience.</br>
 No more juggling between a designer and a developer. From brand identity and logo design, to UI, to fully coded front-end. One person, one process, no gaps 🌟</br>
@@ -17,7 +16,6 @@ Do you have a question or idea?</br>
 No idea is too early. I'm happy to think it through with you from wherever you are.</br>
 Feel free to text me "Hi" 💬</p>
 
-<h1 align="left">🚀 Skills Showcase</h1>
 
 ### Languages
 
