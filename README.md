@@ -8,7 +8,15 @@
 &nbsp;
 
 <h1 align="left"> About Me</h1>
-<p align="justify">Design-Focused Frontend Developer with over 4 years of experience in graphic design and web development. Specializes in creating user-centered, responsive web solutions by integrating UI/UX principles with technical expertise. Proficient in React, TypeScript, and Figma, with a proven track record of translating design concepts into efficient, visually appealing digital products. Skilled in working collaboratively with cross-functional teams to deliver sustainable solutions that balance functionality and aesthetics.</p>
+<p align="justify">Hi there 👋</br>
+I'm Ayaka Kojima, a freelance Front-End Developer & UI Designer with 9+ years of experience.</br>
+No more juggling between a designer and a developer. From brand identity and logo design, to UI, to fully coded front-end. One person, one process, no gaps 🌟</br></br>
+
+If you're launching something new, I can own the whole thing from day one. If you're a small team looking for ongoing support, I understand both design and development, so I pick up context fast, keep communication light.</br></br>
+
+Do you have a question or idea?</br>
+No idea is too early. I'm happy to think it through with you from wherever you are.</br>
+Feel free to text me "Hi" 💬</p>
 
 <h1 align="left">🚀 Skills Showcase</h1>
 
