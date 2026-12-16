@@ -1,9 +1,9 @@
 <img width="1584" height="396" alt="header-white-bg" src="https://github.com/user-attachments/assets/c2867e6b-08c6-4ddd-8f16-49ea92e414d0" />
 
 <p align="left">
-<a href="https://www.linkedin.com/in/ayakakojimaak/" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg" height="30" width="40" /></a>
- <a href="https://www.upwork.com/freelancers/~01ae611c01ac66b6b1" target="_blank"><img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/upwork.svg" height="30" width="40" /></a>
- <a href="mailto: ayakakojima.ak@gmail.com" target="blank"><img align="center" src="https://simpleicons.org/icons/gmail.svg" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/ayakakojimaak/" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/4a46c8ce-25b1-4faf-8fe1-31e9aa57e0b0" height="30" width="40" alt="LinkedIn" /></a>
+ <a href="https://www.upwork.com/freelancers/~01ae611c01ac66b6b1" target="_blank"><img align="center" src="https://github.com/user-attachments/assets/73b9aa80-2dde-49a4-ae70-bfecd394c3bd" height="30" width="40" /></a>
+ <a href="mailto: ayakakojima.ak@gmail.com" target="blank"><img align="center" src="https://github.com/user-attachments/assets/f47a9d52-b0c2-4d4b-aa27-0419acbb739e" height="30" width="40" /></a>
 </p>
 &nbsp;
 
